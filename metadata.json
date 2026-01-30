@@ -1,0 +1,9 @@
+{
+  "name": "ThenicsAI",
+  "description": "A comprehensive calisthenics training app with AI coaching, real-time progress tracking, and premium features.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
